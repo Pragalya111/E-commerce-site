@@ -1,37 +1,42 @@
 export const products = [
   {
-    id: 1,
-    name: "Chocolate Cupcake",
-    price: 120,
-    image:"https://thescranline.com/wp-content/uploads/2023/04/CHOCOLATE-CUPCAKES-25-S-01.jpg",
-    description: "Rich chocolate cupcake topped with smooth buttercream frosting."
+    _id: "1",
+    name: "Wireless Headphones",
+    image: "https://picsum.photos/seed/headphones/600/400",
+    description:
+      "High-quality sound with noise isolation. Perfect for music lovers.",
+    price: 89.99,
   },
   {
-    id: 2,
-    name: "Strawberry Ice Cream",
-    price: 150,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5xaCcJX3tj95MwBMMgfmG4-Houw4BvuUxfQ&s",
-    description: "Creamy strawberry ice cream made with fresh berries and milk."
+    _id: "2",
+    name: "Smartwatch Series X",
+    image: "https://picsum.photos/seed/watch/600/400",
+    description:
+      "Track your steps, heart rate, and notifications with premium accuracy.",
+    price: 129.99,
   },
   {
-    id: 3,
-    name: "Blueberry Cheesecake",
-    price: 280,
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwQ_6W8lSeDNFhaTlAHZFrAvy9mu5THSa_BA&s",
-    description: "Soft cheesecake filled with blueberry compote and buttery crust."
+    _id: "3",
+    name: "Gaming Keyboard",
+    image: "https://picsum.photos/seed/keyboard/600/400",
+    description:
+      "RGB mechanical keys with fast response for gamers and creators.",
+    price: 59.99,
   },
   {
-    id: 4,
-    name: "Vanilla Donut",
-    price: 90,
-    image: "https://www.errenskitchen.com/wp-content/uploads/2020/01/Baked-Vanilla-Donuts-1200.jpg",
-    description: "Freshly glazed vanilla donut with sweet icing and sprinkles."
+    _id: "4",
+    name: "4K Action Camera",
+    image: "https://picsum.photos/seed/camera/600/400",
+    description:
+      "Waterproof, ultra-wide lens, and 4K UHD recording for adventures.",
+    price: 149.99,
   },
   {
-    id: 5,
-    name: "Macarons Box",
-    price: 350,
-    image: "https://www.meette.in/cdn/shop/files/MACARONS-BOX-1.png?v=1744607604",
-    description: "Colorful assorted French macarons with soft creamy filling."
-  }
+    _id: "5",
+    name: "Bluetooth Speaker",
+    image: "https://picsum.photos/seed/speaker/600/400",
+    description:
+      "Powerful bass and HD sound. Compact and lightweight for travel.",
+    price: 39.99,
+  },
 ];
